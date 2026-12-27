@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Ismam Hamim 👋
 
-<!--
-**ismamhamim/ismamhamim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Python | Web Development | AI
 
-Here are some ideas to get you started:
+I'm passionate about technology and building useful software.
+I enjoy exploring how things work, learning new technologies,
+and turning ideas into real-world projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently exploring AI-powered applications
+- 🌱 Learning Python, Web Development and AI
+- 💡 Interested in EdTech and software development
+- 🎯 Focused on building practical projects and improving my skills
+- 📍 Bangladesh
+
+### 🛠️ Technologies & Tools
+
+- **Languages:** Python, JavaScript, HTML, CSS
+- **Web Development:** React, Next.js
+- **Tools:** Git, GitHub, VS Code
+- **Interests:** Artificial Intelligence, EdTech, Automation
+
+### 🚀 What I'm Building
+
+- AI-powered learning and flashcard platform
+- Educational technology projects
+- Personal web development projects
+
+### 📫 Connect With Me
+
+- GitHub: [@ismamhamim](https://github.com/ismamhamim)
+
+*Learning, building, and improving — one project at a time.*
